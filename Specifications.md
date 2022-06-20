@@ -21,6 +21,10 @@
 * Credits
 * Legal notices
 
+## Notifications
+
+  * Reminders 10 minutes before a faved session.
+
 ## Supported OS
 
 * iOS
