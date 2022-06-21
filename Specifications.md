@@ -7,6 +7,7 @@
     * Abstract
       * Details
       * Level
+      * Category
       * Language
     * Speakers
     * OpenFeedback
@@ -15,6 +16,8 @@
   * Rooms
   * Faved
   * Languages
+  * Categories
+  * levels
 
 ### Venue
 
