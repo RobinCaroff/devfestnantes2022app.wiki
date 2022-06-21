@@ -56,3 +56,8 @@
 
 * English - default
 * French
+
+## Tooling
+
+* Firebase Analytics
+* Firebase Crashlytics
