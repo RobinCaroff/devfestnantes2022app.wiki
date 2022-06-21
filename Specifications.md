@@ -3,23 +3,42 @@
 ### Agenda
 
 * Days
-* Sessions
-* Speakers
-* OpenFeedback
+  * Sessions
+    * Abstract
+      * Details
+      * Level
+      * Language
+    * Speakers
+    * OpenFeedback
+    * Fav Button
+* Filters
+  * Rooms
+  * Faved
+  * Languages
 
 ### Venue
 
 * Venue details
 * Venue plan
+* Transports info
 * Open navigation shortcut (to Google Maps (Android) or Plan (iOS))
 
 ### About
 
 * Event details
+  * FAQ
+  * Terms of service
+  * Code of conduct
 * Social links
 * Sponsors (TBC)
 * Credits
-* Legal notices
+* Open source licences
+* Version info
+
+## Persistence
+
+  * Local DB
+  * Synchronisation with Google Account (TBD)
 
 ## Notifications
 
