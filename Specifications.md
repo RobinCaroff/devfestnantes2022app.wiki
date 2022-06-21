@@ -60,5 +60,5 @@
 
 ## Tooling
 
-* Firebase Analytics
+* Firebase Analytics - see [Analytics page](Analytics)
 * Firebase Crashlytics
