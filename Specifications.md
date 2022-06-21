@@ -37,6 +37,7 @@
 * Credits
 * Open source licences
 * Version info
+* Contact
 
 ## Persistence
 
