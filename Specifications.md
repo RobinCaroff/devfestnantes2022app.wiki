@@ -41,7 +41,7 @@
 
 ## Persistence
 
-  * Local DB
+  * Local DB / Firestore (TBD)
   * Synchronisation with Google Account (TBD)
 
 ## Notifications
