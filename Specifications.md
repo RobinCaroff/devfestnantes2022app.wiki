@@ -23,6 +23,7 @@
 
 * Venue details
 * Venue plan
+  * Images or Mapbox (TBC)
 * Transports info
 * Open navigation shortcut (to Google Maps (Android) or Plan (iOS))
 
