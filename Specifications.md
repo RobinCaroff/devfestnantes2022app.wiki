@@ -48,6 +48,7 @@
 ## Notifications
 
   * Reminders 10 minutes before a faved session.
+  * Reminder OpenFeedback
 
 ## Supported OS
 
